@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.jupyter/
+.vscode/
+.DS_Store
+Thumbs.db
+.eggs/
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.cache/
+outputs/
+ttm_finetuned_models/

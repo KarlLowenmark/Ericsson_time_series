@@ -1,0 +1,10 @@
+pandas
+torch
+transformers
+datasets
+plotly
+granite-tsfm
+matplotlib
+accelerate
+ipython
+notebook
